@@ -23,7 +23,7 @@ Body:
     "types": null
 }
 HTTP/1.1 200 OK
-Date: Mon, 01 Sep 2025 13:01:38 GMT
+Date: Mon, 01 Sep 2025 15:57:22 GMT
 Server: Apache/2.4.52 (Ubuntu)
 Access-Control-Allow-Origin: *
 Access-Control-Allow-Methods: POST
@@ -36,17 +36,17 @@ Content-Type: application/json;charset=UTF-8
 
 {
     "status": "OK",
-    "place_id": "37ed7965b37c0cf74ec1d06a29538d8b",
+    "place_id": "64d1db0064acf6638ce14662543f54ff",
     "scope": "APP",
-    "reference": "7571753abf700c298bbf9023fad641ff7571753abf700c298bbf9023fad641ff",
-    "id": "7571753abf700c298bbf9023fad641ff"
+    "reference": "83e6bdf7f5c5d08c0df44137a8642abb83e6bdf7f5c5d08c0df44137a8642abb",
+    "id": "83e6bdf7f5c5d08c0df44137a8642abb"
 }
 Request method:	GET
-Request URI:	https://rahulshettyacademy.com/maps/api/place/get/json?key=qaclick123&place_id=37ed7965b37c0cf74ec1d06a29538d8b
+Request URI:	https://rahulshettyacademy.com/maps/api/place/get/json?key=qaclick123&place_id=64d1db0064acf6638ce14662543f54ff
 Proxy:			<none>
 Request params:	<none>
 Query params:	key=qaclick123
-				place_id=37ed7965b37c0cf74ec1d06a29538d8b
+				place_id=64d1db0064acf6638ce14662543f54ff
 Form params:	<none>
 Path params:	<none>
 Headers:		Accept=*/*
@@ -55,7 +55,7 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:			<none>
 HTTP/1.1 200 OK
-Date: Mon, 01 Sep 2025 13:01:38 GMT
+Date: Mon, 01 Sep 2025 15:57:22 GMT
 Server: Apache/2.4.52 (Ubuntu)
 Access-Control-Allow-Origin: *
 Access-Control-Allow-Methods: POST
@@ -92,10 +92,10 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:
 {
-    "place_id": "37ed7965b37c0cf74ec1d06a29538d8b"
+    "place_id": "64d1db0064acf6638ce14662543f54ff"
 }
 HTTP/1.1 200 OK
-Date: Mon, 01 Sep 2025 13:01:40 GMT
+Date: Mon, 01 Sep 2025 15:57:24 GMT
 Server: Apache/2.4.52 (Ubuntu)
 Access-Control-Allow-Origin: *
 Access-Control-Allow-Methods: POST
