@@ -23,7 +23,7 @@ public class AddPlace {
         return accuracy;
     }
 
-    
+
     public void setAccuracy(int accuracy) {
         this.accuracy = accuracy;
     }
